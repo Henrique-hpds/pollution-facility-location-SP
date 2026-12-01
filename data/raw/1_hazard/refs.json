@@ -8,9 +8,17 @@
         }, 
         {
             "type": "airports",
-            "url": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B49BFC92D-E02A-4CB4-83FE-BAAB1012F85C%7D",
-            "download": "http://datageo.ambiente.sp.gov.br/geoserver/datageo/AEROPORTOS_PUBLICOS_ANAC_2021/wfs?version=1.0.0&request=GetFeature&outputFormat=SHAPE-ZIP&typeName=AEROPORTOS_PUBLICOS_ANAC_2021",
-            "description": "Map of public and private airports in São Paulo"
+            "title": "OpenStreetMap Aerodromes",
+            "source": "OpenStreetMap",
+            "url": "https://www.openstreetmap.org/",
+            "license": "ODbL 1.0",
+            "extraction_tool": "QuickOSM (QGIS)",
+            "query": {
+                "key": "aeroway",
+                "value": "aerodrome",
+                "area": "São Paulo, São Paulo, Brasil"
+            },
+            "description": "Map of airports and aerodromes within the municipality of São Paulo, extracted from OpenStreetMap using QuickOSM."
         },
         {
             "type": "roadways",
