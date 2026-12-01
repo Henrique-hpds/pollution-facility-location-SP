@@ -29,6 +29,15 @@
             "description": "Map of São Paulo's road network based on the CET functional road classification, including arterial roads, highways, and expressways (VTR). These categories were selected due to their generally higher traffic volumes and potential contribution to vehicular air pollution. Collector roads, local roads, and pedestrian streets were excluded due to their typically lower traffic intensity."
         }
     ],
+    "exposure": [
+        {
+            "type": "population",
+            "title": "Setor Censitário 2022 - IBGE",
+            "source": "GeoSampa",
+            "url": "https://metadados.geosampa.prefeitura.sp.gov.br/geonetwork/srv/por/catalog.search#/metadata/75b0f795-c31c-4e3c-a1b8-5875e9ef3ae9",
+            "description": "Map detailing population distribution across census tracts in São Paulo."
+        }
+    ],
     "general": [
         {
             "type": "sensus_tracts",
