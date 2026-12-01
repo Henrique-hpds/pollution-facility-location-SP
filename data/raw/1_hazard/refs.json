@@ -1,0 +1,15 @@
+{
+    "hazard": [
+        {
+            "type": "industrial_zones",
+            "url": "https://gestaourbana.prefeitura.sp.gov.br/marco-regulatorio/zoneamento/arquivos/",
+            "description": "Map of industrial and economic development zones in São Paulo, including predominantly industrial areas (ZPI-1 and ZPI-2) and economic development areas (ZDE-1 and ZDE-2), encompassing small, medium, and large-scale industrial activities, as well as knowledge- and technology-intensive activities."
+        }, 
+        {
+            "type": "airports",
+            "url": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B49BFC92D-E02A-4CB4-83FE-BAAB1012F85C%7D",
+            "download": "http://datageo.ambiente.sp.gov.br/geoserver/datageo/AEROPORTOS_PUBLICOS_ANAC_2021/wfs?version=1.0.0&request=GetFeature&outputFormat=SHAPE-ZIP&typeName=AEROPORTOS_PUBLICOS_ANAC_2021",
+            "description": "Map of public and private airports in São Paulo"
+        }
+    ]
+}
