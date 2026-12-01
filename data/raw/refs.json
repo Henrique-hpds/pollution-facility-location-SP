@@ -2,7 +2,8 @@
     "hazard": [
         {
             "type": "industrial_zones",
-            "title": "Zoneamento", 
+            "title": "Zoneamento",
+            "source": "Secretaria Municipal de Urbanismo e Licenciamento, Prefeitura de São Paulo - Gestão Urbana", 
             "url": "https://gestaourbana.prefeitura.sp.gov.br/marco-regulatorio/zoneamento/arquivos/",
             "description": "Map of industrial and economic development zones in São Paulo, including predominantly industrial areas (ZPI-1 and ZPI-2) and economic development areas (ZDE-1 and ZDE-2), encompassing small, medium, and large-scale industrial activities, as well as knowledge- and technology-intensive activities."
         }, 
@@ -23,8 +24,18 @@
         {
             "type": "roadways",
             "title": "Classificação Viária CET",
+            "source": "GeoSampa",
             "url": "https://metadados.geosampa.prefeitura.sp.gov.br/geonetwork/srv/por/catalog.search#/metadata/7020f677-3480-455f-a0cc-8a3f4d4a025a", 
             "description": "Map of São Paulo's road network based on the CET functional road classification, including arterial roads, highways, and expressways (VTR). These categories were selected due to their generally higher traffic volumes and potential contribution to vehicular air pollution. Collector roads, local roads, and pedestrian streets were excluded due to their typically lower traffic intensity."
+        }
+    ],
+    "general": [
+        {
+            "type": "sensus_tracts",
+            "title": "Setor Censitário 2022",
+            "source": "GeoSampa",
+            "url": "https://metadados.geosampa.prefeitura.sp.gov.br/geonetwork/srv/por/catalog.search#/metadata/008874e3-7c69-4f09-b5fb-432f26c57da7",
+            "description": "Map of 2022 census tracts in São Paulo"
         }
     ]
 }
