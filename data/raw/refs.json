@@ -38,6 +38,17 @@
             "description": "Map detailing population distribution across census tracts in São Paulo."
         }
     ],
+    "vulnerability": [
+        {
+            "type": "age_span_per_tract",
+            "title": "Dados Agredados por Setores Censitários - Demografia - Senso 2022",
+            "source": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+            "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/",
+            "download_url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_demografia_BR.zip",
+            "documentation": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx",
+            "description": "Population counts by age group at the census tract level, derived from the 2022 Brazilian Demographic Census."
+        }
+    ],
     "general": [
         {
             "type": "sensus_tracts",
